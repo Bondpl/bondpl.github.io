@@ -1,0 +1,492 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Privacy Policy - LoveLetter</title>
+    <style>
+      :root {
+        --bg: #ffffff;
+        --text: #1a1a1a;
+        --muted: #595959;
+        --border: #dcdcdc;
+        --link: #0f4c81;
+        --surface: #f7f7f7;
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      body {
+        margin: 0;
+        padding: 0;
+        font-family:
+          -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue",
+          Arial, sans-serif;
+        font-size: 15px;
+        line-height: 1.65;
+        color: var(--text);
+        background-color: var(--bg);
+        -webkit-font-smoothing: antialiased;
+      }
+
+      .container {
+        max-width: 740px;
+        margin: 0 auto;
+        padding: 48px 24px 72px;
+      }
+
+      .header {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: flex-start;
+        justify-content: space-between;
+        gap: 16px;
+        padding-bottom: 20px;
+        margin-bottom: 28px;
+        border-bottom: 1px solid var(--border);
+      }
+
+      .doc-label {
+        margin: 0 0 4px;
+        font-size: 0.75rem;
+        font-weight: 600;
+        letter-spacing: 0.08em;
+        text-transform: uppercase;
+        color: var(--muted);
+      }
+
+      h1 {
+        margin: 0;
+        font-size: 1.75rem;
+        font-weight: 600;
+        letter-spacing: -0.01em;
+        color: var(--text);
+      }
+
+      .updated {
+        margin: 6px 0 0;
+        font-size: 0.875rem;
+        color: var(--muted);
+      }
+
+      .lang-switch {
+        display: inline-flex;
+        border: 1px solid var(--border);
+        border-radius: 4px;
+        overflow: hidden;
+        background: var(--bg);
+      }
+
+      .lang-btn {
+        border: none;
+        background: transparent;
+        padding: 6px 14px;
+        font-family: inherit;
+        font-size: 0.8125rem;
+        font-weight: 600;
+        color: var(--muted);
+        cursor: pointer;
+      }
+
+      .lang-btn + .lang-btn {
+        border-left: 1px solid var(--border);
+      }
+
+      .lang-btn.active {
+        background: var(--text);
+        color: #ffffff;
+      }
+
+      h2 {
+        margin: 32px 0 10px;
+        font-size: 1.1rem;
+        font-weight: 600;
+        color: var(--text);
+      }
+
+      p {
+        margin: 0 0 14px;
+      }
+
+      ul {
+        margin: 8px 0 16px;
+        padding-left: 20px;
+      }
+
+      li {
+        margin-bottom: 8px;
+      }
+
+      a {
+        color: var(--link);
+        text-decoration: underline;
+        text-underline-offset: 2px;
+      }
+
+      a:hover {
+        color: #092e4f;
+      }
+
+      .notice {
+        padding: 14px 16px;
+        margin: 20px 0;
+        background: var(--surface);
+        border: 1px solid var(--border);
+        font-size: 0.9375rem;
+      }
+
+      [data-lang-section] {
+        display: none;
+      }
+
+      [data-lang-section].active {
+        display: block;
+      }
+
+      footer {
+        margin-top: 48px;
+        padding-top: 20px;
+        border-top: 1px solid var(--border);
+        font-size: 0.8125rem;
+        color: var(--muted);
+      }
+
+      @media print {
+        .lang-switch {
+          display: none;
+        }
+
+        .container {
+          padding: 0;
+          max-width: 100%;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <main class="container">
+      <header class="header">
+        <div>
+          <p class="doc-label" id="page-label">Legal Document</p>
+          <h1 id="page-title">Privacy Policy - LoveLetter</h1>
+          <p class="updated" id="page-updated">
+            Last updated: December 3, 2026
+          </p>
+        </div>
+        <div class="lang-switch" role="group" aria-label="Language switcher">
+          <button
+            type="button"
+            class="lang-btn active"
+            data-lang-btn="en"
+            aria-pressed="true"
+          >
+            EN
+          </button>
+          <button
+            type="button"
+            class="lang-btn"
+            data-lang-btn="pl"
+            aria-pressed="false"
+          >
+            PL
+          </button>
+        </div>
+      </header>
+
+      <!-- ENGLISH VERSION -->
+      <section data-lang-section="en" class="active">
+        <p>
+          This Privacy Policy sets out the rules for processing and protecting
+          information in connection with your use of the
+          <strong>LoveLetter</strong> mobile application ("the Application").
+        </p>
+
+        <div class="notice">
+          <strong>Account-Free Architecture:</strong> The Application does not
+          require user registration and does not collect email addresses,
+          telephone numbers, or passwords. Drawings exchanged between paired
+          devices are encrypted on the sender's device prior to transmission.
+        </div>
+
+        <h2>1. Data Controller and Contact Details</h2>
+        <p>
+          The controller of the data processed in connection with the
+          Application is <strong>Rafał Majewski</strong>.
+        </p>
+        <p>
+          All inquiries regarding privacy and data protection may be directed to:
+          <a href="mailto:bonddevhelp@gmail.com">bonddevhelp@gmail.com</a>.
+        </p>
+
+        <h2>2. Categories of Data Processed</h2>
+        <p>
+          Depending on how you use the Application, the following categories of
+          technical and service data may be processed:
+        </p>
+        <ul>
+          <li>
+            <strong>Session and Pairing Data:</strong> Anonymous technical
+            identifiers and temporary pairing codes required to establish and
+            maintain a connection between two devices.
+          </li>
+          <li>
+            <strong>Encrypted Content and Cryptographic Keys:</strong> Drawings
+            encrypted on your device prior to upload, together with public
+            cryptographic keys necessary for partner encryption. The controller
+            has no technical ability to access, view, or decrypt the content of
+            drawings.
+          </li>
+          <li>
+            <strong>Push Notification Tokens:</strong> Device push tokens
+            processed solely for the purpose of delivering notifications
+            regarding newly received drawings or changes in pairing status.
+          </li>
+          <li>
+            <strong>Technical and Security Logs:</strong> Basic connection
+            metadata, including IP address, processed temporarily to prevent
+            abuse and ensure the security and stability of the service.
+          </li>
+        </ul>
+
+        <h2>3. Data Retention and Deletion</h2>
+        <p>
+          Transmitted content and pairing data are stored strictly on a
+          temporary basis for the period necessary to deliver the service and are
+          automatically deleted thereafter. You may also terminate an active
+          session and unpair your device at any time directly within the
+          Application.
+        </p>
+
+        <h2>4. Third-Party Services, Advertising, and In-App Purchases</h2>
+        <ul>
+          <li>
+            <strong>Google AdMob (Advertising):</strong> The free version of the
+            Application displays rewarded video advertisements. Google may
+            collect and process device identifiers (such as the Advertising ID),
+            IP address, and ad interaction data in accordance with the
+            <a
+              href="https://policies.google.com/privacy"
+              target="_blank"
+              rel="noopener noreferrer"
+              >Google Privacy Policy</a
+            >. Where required by applicable law, a consent management prompt is
+            presented prior to displaying personalized advertisements.
+          </li>
+          <li>
+            <strong>Google Play Billing (In-App Purchases):</strong> One-time
+            purchases (such as LoveLetter PRO) are processed directly by Google
+            Play. The controller does not receive your payment card or bank
+            account details and processes only a technical purchase verification
+            token required to enable PRO features.
+          </li>
+          <li>
+            <strong>Firebase Cloud Messaging:</strong> Used solely as a
+            transport mechanism to deliver push notifications to your device.
+          </li>
+        </ul>
+
+        <h2>5. Data Subject Rights</h2>
+        <p>
+          Subject to applicable data protection laws, including the General Data
+          Protection Regulation (GDPR) in the European Economic Area, you have
+          the right to request access to your personal data, their
+          rectification or erasure, restriction of processing, as well as the
+          right to lodge a complaint with a competent supervisory authority.
+        </p>
+        <p>
+          To exercise any of these rights, please contact
+          <a href="mailto:bonddevhelp@gmail.com">bonddevhelp@gmail.com</a>.
+        </p>
+
+        <h2>6. Children's Privacy</h2>
+        <p>
+          The Application is not directed to children under the age of 13 (or
+          the applicable minimum age under local law), and the controller does
+          not knowingly collect personal data from children.
+        </p>
+
+        <h2>7. Amendments to This Policy</h2>
+        <p>
+          This Privacy Policy may be updated from time to time to reflect legal
+          or technical changes. The current version is always published on this
+          page with the corresponding revision date.
+        </p>
+      </section>
+
+      <!-- POLISH VERSION -->
+      <section data-lang-section="pl">
+        <p>
+          Niniejsza Polityka Prywatności określa zasady przetwarzania i ochrony
+          informacji w związku z korzystaniem z aplikacji mobilnej
+          <strong>LoveLetter</strong> („Aplikacja”).
+        </p>
+
+        <div class="notice">
+          <strong>Brak kont użytkowników:</strong> Aplikacja nie wymaga
+          rejestracji oraz nie gromadzi adresów e-mail, numerów telefonów ani
+          haseł. Rysunki przesyłane między sparowanymi urządzeniami są
+          szyfrowane na urządzeniu nadawcy przed ich wysłaniem.
+        </div>
+
+        <h2>1. Administrator danych i kontakt</h2>
+        <p>
+          Administratorem danych przetwarzanych w związku z funkcjonowaniem
+          Aplikacji jest <strong>Rafał Majewski</strong>.
+        </p>
+        <p>
+          Wszelkie zapytania dotyczące prywatności i ochrony danych osobowych
+          należy kierować na adres:
+          <a href="mailto:bonddevhelp@gmail.com">bonddevhelp@gmail.com</a>.
+        </p>
+
+        <h2>2. Kategorie przetwarzanych danych</h2>
+        <p>
+          W zależności od sposobu korzystania z Aplikacji przetwarzane mogą być
+          następujące kategorie danych technicznych i usługowych:
+        </p>
+        <ul>
+          <li>
+            <strong>Dane sesji i parowania:</strong> Anonimowe identyfikatory
+            techniczne oraz tymczasowe kody parowania niezbędne do nawiązania i
+            utrzymania połączenia pomiędzy dwoma urządzeniami.
+          </li>
+          <li>
+            <strong>Zaszyfrowane treści i klucze kryptograficzne:</strong>
+            Rysunki szyfrowane na urządzeniu przed przesłaniem oraz klucze
+            publiczne wymagane do szyfrowania między partnerami. Administrator
+            nie ma technicznej możliwości podglądu ani odszyfrowania przesyłanych
+            rysunków.
+          </li>
+          <li>
+            <strong>Tokeny powiadomień Push:</strong> Tokeny urządzeń
+            wykorzystywane wyłącznie w celu dostarczania powiadomień o nowych
+            rysunkach lub zmianie statusu parowania.
+          </li>
+          <li>
+            <strong>Dane techniczne i bezpieczeństwa:</strong> Podstawowe
+            metadane połączenia (w tym adres IP), przetwarzane tymczasowo w celu
+            przeciwdziałania nadużyciom oraz zapewnienia bezpieczeństwa i
+            stabilności usługi.
+          </li>
+        </ul>
+
+        <h2>3. Okres przechowywania i usuwanie danych</h2>
+        <p>
+          Przesyłane treści oraz dane parowania przechowywane są wyłącznie
+          tymczasowo przez czas niezbędny do świadczenia usługi, po czym ulegają
+          automatycznemu usunięciu. Użytkownik może ponadto w każdej chwili
+          zakończyć aktywną sesję i rozłączyć parę bezpośrednio w Aplikacji.
+        </p>
+
+        <h2>4. Usługi podmiotów trzecich, reklamy i płatności</h2>
+        <ul>
+          <li>
+            <strong>Google AdMob (Reklamy):</strong> Bezpłatna wersja Aplikacji
+            wyświetla reklamy wideo z nagrodą. Google może przetwarzać
+            identyfikatory reklamowe urządzenia, adres IP oraz dane dotyczące
+            interakcji z reklamami zgodnie z
+            <a
+              href="https://policies.google.com/privacy"
+              target="_blank"
+              rel="noopener noreferrer"
+              >Polityką prywatności Google</a
+            >. W przypadkach wymaganych przez przepisy prawa (w szczególności na
+            terenie EOG) wyświetlany jest formularz wyboru zgody.
+          </li>
+          <li>
+            <strong>Google Play Billing (Zakupy w aplikacji):</strong>
+            Jednorazowe zakupy (takie jak LoveLetter PRO) realizowane są
+            bezpośrednio przez Google Play. Administrator nie otrzymuje danych
+            karty płatniczej ani rachunku bankowego użytkownika i przetwarza
+            wyłącznie techniczny token weryfikacji zakupu w celu odblokowania
+            funkcji PRO.
+          </li>
+          <li>
+            <strong>Firebase Cloud Messaging:</strong> Usługa wykorzystywana
+            wyłącznie jako warstwa transportowa do dostarczania powiadomień push
+            na urządzenie użytkownika.
+          </li>
+        </ul>
+
+        <h2>5. Prawa osób, których dane dotyczą (RODO)</h2>
+        <p>
+          Na zasadach określonych w obowiązujących przepisach, w tym w
+          Rozporządzeniu Parlamentu Europejskiego i Rady (UE) 2016/679 (RODO),
+          przysługuje Pani/Panu prawo dostępu do danych, ich sprostowania,
+          usunięcia, ograniczenia przetwarzania, a także prawo wniesienia skargi
+          do organu nadzorczego (Prezesa Urzędu Ochrony Danych Osobowych, PUODO).
+        </p>
+        <p>
+          W celu realizacji powyższych praw należy skontaktować się pod adresem:
+          <a href="mailto:bonddevhelp@gmail.com">bonddevhelp@gmail.com</a>.
+        </p>
+
+        <h2>6. Ochrona prywatności dzieci</h2>
+        <p>
+          Aplikacja nie jest przeznaczona dla dzieci poniżej 13. roku życia (lub
+          innego minimalnego wieku wymaganego przez właściwe przepisy krajowe),
+          a Administrator nie gromadzi świadomie danych osobowych od dzieci.
+        </p>
+
+        <h2>7. Zmiany Polityki Prywatności</h2>
+        <p>
+          Niniejsza Polityka Prywatności może podlegać okresowym aktualizacjom
+          wynikającym ze zmian prawnych lub technicznych. Aktualna wersja
+          dokumentu jest zawsze publikowana na niniejszej stronie wraz z datą
+          ostatniej aktualizacji.
+        </p>
+      </section>
+
+      <footer id="page-footer">LoveLetter - Privacy Policy</footer>
+    </main>
+
+    <script>
+      const buttons = document.querySelectorAll("[data-lang-btn]");
+      const sections = document.querySelectorAll("[data-lang-section]");
+      const labelEl = document.getElementById("page-label");
+      const titleEl = document.getElementById("page-title");
+      const updatedEl = document.getElementById("page-updated");
+      const footerEl = document.getElementById("page-footer");
+
+      const meta = {
+        en: {
+          label: "Legal Document",
+          title: "Privacy Policy - LoveLetter",
+          updated: "Last updated: December 3, 2026",
+          footer: "LoveLetter - Privacy Policy",
+        },
+        pl: {
+          label: "Dokument prawny",
+          title: "Polityka Prywatności - LoveLetter",
+          updated: "Ostatnia aktualizacja: 3 grudnia 2026",
+          footer: "LoveLetter - Polityka Prywatności",
+        },
+      };
+
+      buttons.forEach((btn) => {
+        btn.addEventListener("click", () => {
+          const lang = btn.getAttribute("data-lang-btn");
+          buttons.forEach((b) => {
+            const isActive = b === btn;
+            b.classList.toggle("active", isActive);
+            b.setAttribute("aria-pressed", String(isActive));
+          });
+          sections.forEach((s) =>
+            s.classList.toggle(
+              "active",
+              s.getAttribute("data-lang-section") === lang,
+            ),
+          );
+          document.documentElement.lang = lang;
+          document.title = meta[lang].title;
+          labelEl.textContent = meta[lang].label;
+          titleEl.textContent = meta[lang].title;
+          updatedEl.textContent = meta[lang].updated;
+          footerEl.textContent = meta[lang].footer;
+        });
+      });
+    </script>
+  </body>
+</html>
