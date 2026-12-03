@@ -22,8 +22,8 @@
         margin: 0;
         padding: 0;
         font-family:
-          -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue",
-          Arial, sans-serif;
+          -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+          "Helvetica Neue", Arial, sans-serif;
         font-size: 15px;
         line-height: 1.65;
         color: var(--text);
@@ -110,9 +110,10 @@
         margin: 0 0 14px;
       }
 
-      ul {
+      ul,
+      ol {
         margin: 8px 0 16px;
-        padding-left: 20px;
+        padding-left: 22px;
       }
 
       li {
@@ -198,244 +199,737 @@
       <!-- ENGLISH VERSION -->
       <section data-lang-section="en" class="active">
         <p>
-          This Privacy Policy sets out the rules for processing and protecting
-          information in connection with your use of the
-          <strong>LoveLetter</strong> mobile application ("the Application").
+          This Privacy Policy explains how information is handled when you use
+          the <strong>LoveLetter</strong> mobile application (the “App”) and
+          visit this Privacy Policy page.
         </p>
 
         <div class="notice">
-          <strong>Account-Free Architecture:</strong> The Application does not
-          require user registration and does not collect email addresses,
-          telephone numbers, or passwords. Drawings exchanged between paired
-          devices are encrypted on the sender's device prior to transmission.
+          <strong>Account-Free Architecture:</strong> LoveLetter does not
+          require user registration and does not collect your name, email
+          address, telephone number, or password to use the App. Drawings and
+          photos exchanged between paired devices are encrypted on the sender’s
+          device before transmission.
         </div>
 
-        <h2>1. Data Controller and Contact Details</h2>
+        <h2>1. Who we are</h2>
         <p>
-          The controller of the data processed in connection with the
-          Application is <strong>Rafał Majewski</strong>.
+          <strong>LoveLetter</strong> is developed by
+          <strong>Rafał Majewski</strong>. Rafał Majewski is the controller
+          responsible for the personal data processing described in this policy.
         </p>
         <p>
-          All inquiries regarding privacy and data protection may be directed to:
+          Privacy enquiries:
           <a href="mailto:bonddevhelp@gmail.com">bonddevhelp@gmail.com</a>.
         </p>
-
-        <h2>2. Categories of Data Processed</h2>
         <p>
-          Depending on how you use the Application, the following categories of
-          technical and service data may be processed:
+          LoveLetter is designed around direct device pairing without user
+          accounts. Your pairing state and local preferences are stored on your
+          device, while encrypted drawings and pairing metadata pass through
+          delivery infrastructure strictly on a temporary basis so they can
+          reach your paired partner’s device.
+        </p>
+
+        <h2>2. Data the App handles</h2>
+        <p>
+          Depending on how you use the App, it handles the following categories
+          of data:
         </p>
         <ul>
           <li>
-            <strong>Session and Pairing Data:</strong> Anonymous technical
-            identifiers and temporary pairing codes required to establish and
-            maintain a connection between two devices.
+            <strong>Session and pairing data:</strong> anonymous technical
+            identifiers and temporary pairing codes required to establish,
+            verify, and maintain a pairing connection between two devices.
           </li>
           <li>
-            <strong>Encrypted Content and Cryptographic Keys:</strong> Drawings
-            encrypted on your device prior to upload, together with public
-            cryptographic keys necessary for partner encryption. The controller
-            has no technical ability to access, view, or decrypt the content of
-            drawings.
+            <strong>Encrypted content and cryptographic keys:</strong> drawings
+            and photos encrypted on your device prior to transmission, together
+            with public cryptographic keys necessary for partner encryption. The
+            Developer has no technical ability to access, view, or decrypt the
+            contents of your drawings or photos.
           </li>
           <li>
-            <strong>Push Notification Tokens:</strong> Device push tokens
-            processed solely for the purpose of delivering notifications
-            regarding newly received drawings or changes in pairing status.
+            <strong>Photos, View-Once media, and gallery storage:</strong> if
+            you choose to send a photo, the App uses the Android system file
+            picker so it only accesses the specific image you select. The
+            selected image is temporarily compressed in the App’s private cache
+            (deleted immediately after processing) and encrypted on your device
+            before upload. Optional <strong>View-Once</strong> photos block
+            screenshots while open in the viewer, cannot be saved to the gallery
+            from the App, and have their local cached files deleted upon
+            closing. If you choose to save a received drawing or standard photo
+            to your device gallery, it is stored locally in your device’s
+            <code>Pictures/LoveLetter</code> folder.
           </li>
           <li>
-            <strong>Technical and Security Logs:</strong> Basic connection
+            <strong>Local settings and entitlement state:</strong> app
+            preferences, active pairing state, and purchase entitlement status
+            stored on your device.
+          </li>
+          <li>
+            <strong>Push notification tokens:</strong> device push tokens
+            (Firebase Cloud Messaging) used solely to deliver notifications
+            about newly received drawings, photos (including view-once photos),
+            or changes in pairing status, as well as silent background
+            synchronization messages to refresh the home screen widget.
+          </li>
+          <li>
+            <strong>Technical and security logs:</strong> basic connection
             metadata, including IP address, processed temporarily to prevent
-            abuse and ensure the security and stability of the service.
+            abuse, protect against automated attacks, and maintain service
+            stability.
+          </li>
+          <li>
+            <strong>Advertising data (free version):</strong> in the free
+            version of the App, Google AdMob may process device identifiers
+            (such as the Advertising ID), IP address, and ad interaction data in
+            order to display rewarded video advertisements.
+          </li>
+          <li>
+            <strong>Purchase information:</strong> if you purchase LoveLetter
+            PRO or another in-app product, Google Play supplies purchase status,
+            product identifiers, and technical purchase verification tokens so
+            the App can verify and unlock or restore premium features. The App
+            does not receive your payment card number or bank account details.
+          </li>
+          <li>
+            <strong>Support correspondence:</strong> if you contact us by email,
+            we receive your email address, message, and any attachments or
+            diagnostics you choose to send. Please avoid sending unnecessary
+            personal or sensitive information.
           </li>
         </ul>
-
-        <h2>3. Data Retention and Deletion</h2>
         <p>
-          Transmitted content and pairing data are stored strictly on a
-          temporary basis for the period necessary to deliver the service and are
-          automatically deleted thereafter. You may also terminate an active
-          session and unpair your device at any time directly within the
-          Application.
+          The Developer does not operate an account profile database, does not
+          sell your personal data, and does not use your drawings or pairing
+          data to train general-purpose AI models.
         </p>
 
-        <h2>4. Third-Party Services, Advertising, and In-App Purchases</h2>
+        <h2>3. Pairing, encryption, and optional features</h2>
+        <p>
+          You can pair two devices using temporary codes and anonymous
+          identifiers without signing in with an email address or social
+          account. Drawings and photos are encrypted locally on the sender’s
+          device using the paired partner’s public key before being transmitted,
+          and only the paired devices hold the corresponding private keys
+          required to decrypt them.
+        </p>
+        <p>
+          When sending a photo, you can optionally mark it as
+          <strong>View-Once</strong>. View-Once photos protect the viewer
+          against screenshots on the recipient’s device, do not offer an in-app
+          gallery download option, and are removed from the App’s local cache as
+          soon as the viewer is closed. Standard received drawings and photos
+          can be saved manually to your device gallery if you choose.
+        </p>
+        <p>
+          Push notifications and silent background data messages (Firebase Cloud
+          Messaging) are used only to alert you when a partner sends a new
+          drawing or photo or when pairing status changes, and to synchronize
+          your Android home screen widget in the background when a new drawing
+          arrives. You can disable notifications at any time in your device’s
+          system settings.
+        </p>
+        <p>
+          The free version includes rewarded video advertisements served by
+          Google AdMob. Where required by law (such as in the European Economic
+          Area), a consent management prompt is shown before personalized
+          advertising is served, allowing you to manage or decline personalized
+          ad choices. Purchasing LoveLetter PRO removes the need to rely on
+          rewarded ads for premium features.
+        </p>
+
+        <h2>4. Purposes and legal bases</h2>
+        <p>
+          Where the GDPR or similar data protection law applies, we process data
+          on the following legal bases:
+        </p>
         <ul>
           <li>
-            <strong>Google AdMob (Advertising):</strong> The free version of the
-            Application displays rewarded video advertisements. Google may
-            collect and process device identifiers (such as the Advertising ID),
-            IP address, and ad interaction data in accordance with the
+            <strong
+              >Performance of our agreement with you (Article 6(1)(b)
+              GDPR):</strong
+            >
+            processing pairing identifiers, encrypted drawing transmissions,
+            push notification delivery, and Google Play purchase verification
+            tokens to provide the core App features and paid entitlements you
+            request.
+          </li>
+          <li>
+            <strong>Legitimate interests (Article 6(1)(f) GDPR):</strong>
+            processing temporary technical and security logs to prevent abuse
+            and keep the service reliable, and processing support correspondence
+            to answer enquiries, resolve technical problems, and protect legal
+            claims.
+          </li>
+          <li>
+            <strong>Legal obligation (Article 6(1)(c) GDPR):</strong> retaining
+            information where required to comply with applicable legal
+            obligations.
+          </li>
+          <li>
+            <strong>Consent (Article 6(1)(a) GDPR):</strong> where consent is
+            required by law (for example, for personalized advertising or
+            advertising cookies/identifiers in the EEA), it is requested prior
+            to processing and may be withdrawn at any time.
+          </li>
+        </ul>
+        <p>
+          The Developer does not use your data for automated decision-making
+          producing legal or similarly significant effects, or for profiling.
+        </p>
+
+        <h2>5. Service providers and disclosures</h2>
+        <p>
+          To deliver the App and this website, the following third-party service
+          providers may process technical or service data:
+        </p>
+        <ul>
+          <li>
+            <strong>Google AdMob:</strong> delivers rewarded video
+            advertisements in the free version of the App and processes related
+            ad data under the
             <a
               href="https://policies.google.com/privacy"
               target="_blank"
               rel="noopener noreferrer"
               >Google Privacy Policy</a
-            >. Where required by applicable law, a consent management prompt is
-            presented prior to displaying personalized advertisements.
+            >.
           </li>
           <li>
-            <strong>Google Play Billing (In-App Purchases):</strong> One-time
-            purchases (such as LoveLetter PRO) are processed directly by Google
-            Play. The controller does not receive your payment card or bank
-            account details and processes only a technical purchase verification
-            token required to enable PRO features.
+            <strong>Google Play Billing:</strong> processes in-app purchases
+            (such as LoveLetter PRO). Payment handling is governed by Google’s
+            privacy and payment notices, available via the
+            <a
+              href="https://policies.google.com/privacy"
+              target="_blank"
+              rel="noopener noreferrer"
+              >Google Privacy Policy</a
+            >.
           </li>
           <li>
-            <strong>Firebase Cloud Messaging:</strong> Used solely as a
-            transport mechanism to deliver push notifications to your device.
+            <strong>Firebase Cloud Messaging (Google):</strong> acts solely as a
+            transport layer to deliver push notifications to your device under
+            Google’s privacy terms.
+          </li>
+          <li>
+            <strong>Support email and legal disclosures:</strong> support
+            correspondence sent to
+            <a href="mailto:bonddevhelp@gmail.com">bonddevhelp@gmail.com</a> is
+            hosted by our email provider (Gmail). We may disclose support or
+            technical records where necessary to comply with applicable law or
+            to establish, exercise, or defend legal claims.
+          </li>
+          <li>
+            <strong>Website hosting (GitHub Pages):</strong> this Privacy Policy
+            page is hosted on GitHub Pages, which may process technical request
+            information (such as your IP address) to deliver and secure the
+            page. We do not add analytics scripts, advertising cookies, or
+            third-party font requests to this page.
           </li>
         </ul>
-
-        <h2>5. Data Subject Rights</h2>
         <p>
-          Subject to applicable data protection laws, including the General Data
-          Protection Regulation (GDPR) in the European Economic Area, you have
-          the right to request access to your personal data, their
-          rectification or erasure, restriction of processing, as well as the
-          right to lodge a complaint with a competent supervisory authority.
+          These service providers may process information outside your country,
+          including outside the European Economic Area. Their privacy notices
+          explain the locations and transfer safeguards they apply, such as
+          adequacy decisions or Standard Contractual Clauses where applicable.
+          Contact us if you need more information about international transfers
+          involving data we control.
+        </p>
+
+        <h2>6. Storage and security</h2>
+        <p>
+          Your local preferences, pairing state, and private cryptographic keys
+          are stored in the App’s private storage on your device. Network
+          communication uses encrypted transport (HTTPS/TLS), and drawings and
+          photos are end-to-end encrypted on your device prior to upload so only
+          your paired partner’s device can decrypt them.
         </p>
         <p>
-          To exercise any of these rights, please contact
+          Depending on your Android version, device settings, and backup
+          provider, local App data stored on your device may be included in an
+          Android system backup or device transfer. You can manage or disable
+          device backups in your Android system settings.
+        </p>
+        <p>
+          No storage or transmission system can guarantee complete security.
+          Please protect your device with a screen lock, keep your pairing codes
+          private, and contact us if you suspect a security issue.
+        </p>
+
+        <h2>7. Retention and what unpairing or deletion means</h2>
+        <p>
+          Transmitted encrypted drawings, photos, and temporary pairing codes
+          are stored strictly on a temporary basis for the time needed to
+          deliver the message or complete pairing and are automatically deleted
+          thereafter.
+        </p>
+        <p>
+          Temporary technical and security logs are kept only for a short
+          operational period needed to diagnose faults, maintain stability, and
+          prevent abuse.
+        </p>
+        <p>
+          Local App data (such as local preferences, pairing records, widget
+          cache, and keys) remains in your device’s storage until you unpair,
+          clear the App’s storage, or uninstall the App (while View-Once photo
+          cache files are deleted immediately after viewing). Note that
+          uninstalling the App removes local device storage, but does not
+          automatically delete support emails you previously sent us, remove
+          images you manually saved to your device gallery, reset your device
+          Advertising ID, or erase purchase records retained by Google Play.
+        </p>
+        <p>
+          Support correspondence is retained only as long as necessary to
+          resolve your enquiry and related follow-ups, or to meet legal
+          obligations or establish, exercise, or defend legal claims. Google and
+          GitHub apply their own retention periods to records they control.
+        </p>
+
+        <h2>8. Stop using the App or permanently remove your data</h2>
+        <p>
+          Because LoveLetter has no user accounts, most data is tied only to
+          your device installation and active pairing. To stop all processing
+          and remove local data, follow the relevant steps below:
+        </p>
+        <ol>
+          <li>
+            <strong>Unpair and end your active session:</strong> use the unpair
+            option directly inside the App to disconnect from your partner’s
+            device.
+          </li>
+          <li>
+            <strong>Clear local storage and uninstall:</strong> in Android
+            Settings, open <em>Apps → LoveLetter → Storage</em> (names may vary
+            by device) and select <em>Clear storage / Clear data</em>, then
+            uninstall the App.
+          </li>
+          <li>
+            <strong>Check device backups:</strong> review your Android backup
+            provider settings and remove any device backup containing old App
+            data if you do not want local state restored on another device.
+          </li>
+          <li>
+            <strong>Manage ad consent and Advertising ID:</strong> withdraw ad
+            consent via the App’s privacy/consent option (where available) and
+            reset or delete your Advertising ID in Android Settings (under
+            <em>Privacy / Ads</em> or <em>Google → Ads</em>).
+          </li>
+        </ol>
+
+        <h2>9. Children</h2>
+        <p>
+          The App is not directed to children under the age of 13 (or the
+          applicable minimum age under local law), and the Developer does not
+          knowingly collect personal data from children. Where local law
+          requires a parent or guardian’s authorization for a child’s use of an
+          app or in-app purchases, that authorization must be obtained. If a
+          parent or guardian believes a child has provided personal data (for
+          example, via support email), please contact us at
+          <a href="mailto:bonddevhelp@gmail.com">bonddevhelp@gmail.com</a> so we
+          can assist with deletion.
+        </p>
+
+        <h2>10. Changes and contact</h2>
+        <p>
+          We may update this Privacy Policy from time to time to reflect legal,
+          technical, or operational changes. When we update it, we will revise
+          the “Last updated” date at the top of this page. For material changes
+          to how data is handled, we will provide an appropriate notice in the
+          App or on this page before the change takes effect and obtain consent
+          where required.
+        </p>
+        <p>
+          Privacy questions and requests:
           <a href="mailto:bonddevhelp@gmail.com">bonddevhelp@gmail.com</a>.
-        </p>
-
-        <h2>6. Children's Privacy</h2>
-        <p>
-          The Application is not directed to children under the age of 13 (or
-          the applicable minimum age under local law), and the controller does
-          not knowingly collect personal data from children.
-        </p>
-
-        <h2>7. Amendments to This Policy</h2>
-        <p>
-          This Privacy Policy may be updated from time to time to reflect legal
-          or technical changes. The current version is always published on this
-          page with the corresponding revision date.
         </p>
       </section>
 
       <!-- POLISH VERSION -->
       <section data-lang-section="pl">
         <p>
-          Niniejsza Polityka Prywatności określa zasady przetwarzania i ochrony
+          Niniejsza Polityka Prywatności wyjaśnia zasady przetwarzania i ochrony
           informacji w związku z korzystaniem z aplikacji mobilnej
-          <strong>LoveLetter</strong> („Aplikacja”).
+          <strong>LoveLetter</strong> („Aplikacja”) oraz odwiedzaniem niniejszej
+          strony internetowej.
         </p>
 
         <div class="notice">
-          <strong>Brak kont użytkowników:</strong> Aplikacja nie wymaga
-          rejestracji oraz nie gromadzi adresów e-mail, numerów telefonów ani
-          haseł. Rysunki przesyłane między sparowanymi urządzeniami są
-          szyfrowane na urządzeniu nadawcy przed ich wysłaniem.
+          <strong>Architektura bez kont użytkowników:</strong> LoveLetter nie
+          wymaga rejestracji i nie gromadzi imienia, adresu e-mail, numeru
+          telefonu ani hasła w celu korzystania z Aplikacji. Rysunki oraz
+          zdjęcia przesyłane pomiędzy sparowanymi urządzeniami są szyfrowane na
+          urządzeniu nadawcy przed ich wysłaniem.
         </div>
 
-        <h2>1. Administrator danych i kontakt</h2>
+        <h2>1. Kim jesteśmy (Administrator danych)</h2>
         <p>
-          Administratorem danych przetwarzanych w związku z funkcjonowaniem
-          Aplikacji jest <strong>Rafał Majewski</strong>.
+          Aplikacja <strong>LoveLetter</strong> jest tworzona przez
+          <strong>Rafała Majewskiego</strong>. Rafał Majewski jest
+          administratorem danych osobowych odpowiedzialnym za przetwarzanie
+          opisane w niniejszej polityce.
         </p>
         <p>
-          Wszelkie zapytania dotyczące prywatności i ochrony danych osobowych
-          należy kierować na adres:
+          Kontakt w sprawach prywatności i ochrony danych:
           <a href="mailto:bonddevhelp@gmail.com">bonddevhelp@gmail.com</a>.
         </p>
+        <p>
+          Aplikacja LoveLetter została zaprojektowana w oparciu o bezpośrednie
+          parowanie urządzeń bez zakładania kont użytkowników. Stan parowania i
+          lokalne ustawienia przechowywane są na Twoim urządzeniu, natomiast
+          zaszyfrowane rysunki oraz metadane parowania przechodzą przez
+          infrastrukturę dostarczania wyłącznie tymczasowo, aby mogły dotrzeć do
+          urządzenia sparowanego partnera.
+        </p>
 
-        <h2>2. Kategorie przetwarzanych danych</h2>
+        <h2>2. Dane przetwarzane przez Aplikację</h2>
         <p>
           W zależności od sposobu korzystania z Aplikacji przetwarzane mogą być
-          następujące kategorie danych technicznych i usługowych:
+          następujące kategorie danych:
         </p>
         <ul>
           <li>
-            <strong>Dane sesji i parowania:</strong> Anonimowe identyfikatory
-            techniczne oraz tymczasowe kody parowania niezbędne do nawiązania i
-            utrzymania połączenia pomiędzy dwoma urządzeniami.
+            <strong>Dane sesji i parowania:</strong> anonimowe identyfikatory
+            techniczne oraz tymczasowe kody parowania niezbędne do nawiązania,
+            weryfikacji i utrzymania połączenia pomiędzy dwoma urządzeniami.
           </li>
           <li>
             <strong>Zaszyfrowane treści i klucze kryptograficzne:</strong>
-            Rysunki szyfrowane na urządzeniu przed przesłaniem oraz klucze
-            publiczne wymagane do szyfrowania między partnerami. Administrator
-            nie ma technicznej możliwości podglądu ani odszyfrowania przesyłanych
-            rysunków.
+            rysunki oraz zdjęcia szyfrowane na Twoim urządzeniu przed
+            przesłaniem, a także klucze publiczne wymagane do szyfrowania między
+            partnerami. Twórca nie ma technicznej możliwości dostępu do treści
+            rysunków ani zdjęć, ich podglądu ani odszyfrowania.
           </li>
           <li>
-            <strong>Tokeny powiadomień Push:</strong> Tokeny urządzeń
-            wykorzystywane wyłącznie w celu dostarczania powiadomień o nowych
-            rysunkach lub zmianie statusu parowania.
+            <strong
+              >Zdjęcia, tryb „Wyświetl raz” (View-Once) i zapis do
+              galerii:</strong
+            >
+            jeśli zdecydujesz się wysłać zdjęcie, Aplikacja korzysta z
+            systemowego selektora plików systemu Android, dzięki czemu uzyskuje
+            dostęp wyłącznie do wybranego obrazu. Wybrane zdjęcie jest
+            tymczasowo kompresowane w prywatnej pamięci podręcznej Aplikacji
+            (usuwanej natychmiast po przetworzeniu) i szyfrowane przed
+            wysłaniem. Opcjonalne zdjęcia
+            <strong>„Wyświetl raz” (View-Once)</strong> blokują wykonywanie
+            zrzutów ekranu podczas podglądu w Aplikacji, nie mogą zostać
+            zapisane w galerii z poziomu Aplikacji, a ich lokalne pliki
+            tymczasowe są usuwane po zamknięciu podglądu. Jeśli ręcznie
+            zapiszesz otrzymany rysunek lub standardowe zdjęcie w galerii, plik
+            zostaje zapisany lokalnie w folderze
+            <code>Pictures/LoveLetter</code>.
           </li>
           <li>
-            <strong>Dane techniczne i bezpieczeństwa:</strong> Podstawowe
-            metadane połączenia (w tym adres IP), przetwarzane tymczasowo w celu
-            przeciwdziałania nadużyciom oraz zapewnienia bezpieczeństwa i
-            stabilności usługi.
+            <strong>Lokalne ustawienia i status uprawnień:</strong> preferencje
+            Aplikacji, aktualny stan parowania oraz status uprawnień z tytułu
+            zakupów zapisane na urządzeniu.
+          </li>
+          <li>
+            <strong>Tokeny powiadomień Push:</strong> tokeny urządzeń (Firebase
+            Cloud Messaging) wykorzystywane wyłącznie w celu dostarczania
+            powiadomień o nowo otrzymanych rysunkach, zdjęciach (w tym zdjęciach
+            jednorazowych) lub zmianach statusu parowania, a także cichych
+            komunikatów synchronizacji w tle do odświeżania widżetu ekranu
+            głównego.
+          </li>
+          <li>
+            <strong>Logi techniczne i bezpieczeństwa:</strong> podstawowe
+            metadane połączenia, w tym adres IP, przetwarzane tymczasowo w celu
+            przeciwdziałania nadużyciom, ochrony przed zautomatyzowanymi atakami
+            oraz zapewnienia stabilności usługi.
+          </li>
+          <li>
+            <strong>Dane reklamowe (wersja bezpłatna):</strong> w bezpłatnej
+            wersji Aplikacji usługa Google AdMob może przetwarzać identyfikatory
+            urządzenia (takie jak identyfikator reklamowy – Advertising ID),
+            adres IP oraz dane o interakcjach z reklamami w celu wyświetlania
+            reklam wideo z nagrodą.
+          </li>
+          <li>
+            <strong>Informacje o zakupach:</strong> w przypadku zakupu wersji
+            LoveLetter PRO lub innego produktu w aplikacji, Google Play
+            przekazuje status zakupu, identyfikatory produktu oraz techniczne
+            tokeny weryfikacyjne, dzięki którym Aplikacja może potwierdzić zakup
+            i odblokować lub przywrócić funkcje premium. Aplikacja nie otrzymuje
+            numeru Twojej karty płatniczej ani danych rachunku bankowego.
+          </li>
+          <li>
+            <strong>Korespondencja z pomocą techniczną:</strong> jeśli
+            skontaktujesz się z nami mailowo, otrzymujemy Twój adres e-mail,
+            treść wiadomości oraz ewentualne załączniki lub informacje
+            diagnostyczne, które zdecydujesz się wysłać. Prosimy o
+            nieprzesyłanie zbędnych danych osobowych ani informacji wrażliwych.
           </li>
         </ul>
-
-        <h2>3. Okres przechowywania i usuwanie danych</h2>
         <p>
-          Przesyłane treści oraz dane parowania przechowywane są wyłącznie
-          tymczasowo przez czas niezbędny do świadczenia usługi, po czym ulegają
-          automatycznemu usunięciu. Użytkownik może ponadto w każdej chwili
-          zakończyć aktywną sesję i rozłączyć parę bezpośrednio w Aplikacji.
+          Administrator nie prowadzi bazy profili użytkowników, nie sprzedaje
+          Twoich danych osobowych ani nie wykorzystuje Twoich rysunków czy
+          danych parowania do trenowania modeli AI ogólnego przeznaczenia.
         </p>
 
-        <h2>4. Usługi podmiotów trzecich, reklamy i płatności</h2>
+        <h2>3. Parowanie, szyfrowanie i funkcje opcjonalne</h2>
+        <p>
+          Możesz sparować dwa urządzenia za pomocą tymczasowych kodów i
+          anonimowych identyfikatorów bez logowania się adresem e-mail ani
+          kontem społecznościowym. Rysunki oraz zdjęcia są szyfrowane lokalnie
+          na urządzeniu nadawcy przy użyciu klucza publicznego sparowanego
+          partnera przed wysłaniem, a wyłącznie sparowane urządzenia posiadają
+          odpowiednie klucze prywatne potrzebne do ich odszyfrowania.
+        </p>
+        <p>
+          Podczas wysyłania zdjęcia możesz opcjonalnie włączyć tryb
+          <strong>„Wyświetl raz” (View-Once)</strong>. Zdjęcia w tym trybie
+          blokują możliwość wykonywania zrzutów ekranu podczas podglądu u
+          odbiorcy, nie udostępniają przycisku zapisu do galerii w Aplikacji i
+          są usuwane z lokalnej pamięci podręcznej natychmiast po zamknięciu
+          podglądu. Standardowe otrzymane rysunki oraz zdjęcia możesz
+          opcjonalnie zapisać ręcznie w galerii urządzenia.
+        </p>
+        <p>
+          Powiadomienia Push oraz ciche komunikaty synchronizacji w tle
+          (Firebase Cloud Messaging) służą wyłącznie do informowania o nowym
+          rysunku lub zdjęciu od partnera, o zmianie statusu parowania, a także
+          do synchronizacji widżetu ekranu głównego w tle po otrzymaniu nowego
+          rysunku. Możesz je w każdej chwili wyłączyć w ustawieniach systemowych
+          swojego urządzenia.
+        </p>
+        <p>
+          Wersja bezpłatna zawiera reklamy wideo z nagrodą dostarczane przez
+          Google AdMob. Tam, gdzie wymagają tego przepisy prawa (w szczególności
+          na terenie Europejskiego Obszaru Gospodarczego), przed wyświetleniem
+          spersonalizowanych reklam prezentowany jest formularz zarządzania
+          zgodą, umożliwiający wybór lub odmowę personalizacji. Jednorazowy
+          zakup LoveLetter PRO znosi konieczność korzystania z reklam z nagrodą
+          w celu odblokowania funkcji premium.
+        </p>
+
+        <h2>4. Cele i podstawy prawne przetwarzania (RODO)</h2>
+        <p>
+          W zakresie, w jakim zastosowanie ma RODO lub podobne przepisy o
+          ochronie danych, przetwarzamy dane na następujących podstawach
+          prawnych:
+        </p>
         <ul>
           <li>
-            <strong>Google AdMob (Reklamy):</strong> Bezpłatna wersja Aplikacji
-            wyświetla reklamy wideo z nagrodą. Google może przetwarzać
-            identyfikatory reklamowe urządzenia, adres IP oraz dane dotyczące
-            interakcji z reklamami zgodnie z
+            <strong>Wykonanie umowy z Tobą (art. 6 ust. 1 lit. b RODO):</strong>
+            przetwarzanie identyfikatorów parowania, zaszyfrowanych transmisji
+            rysunków, powiadomień Push oraz tokenów weryfikacji zakupów Google
+            Play w celu świadczenia podstawowych funkcji Aplikacji i realizacji
+            zakupionych uprawnień.
+          </li>
+          <li>
+            <strong
+              >Prawnie uzasadniony interes (art. 6 ust. 1 lit. f RODO):</strong
+            >
+            tymczasowe przetwarzanie logów technicznych i bezpieczeństwa w celu
+            zapobiegania nadużyciom i zapewnienia niezawodności usługi, a także
+            obsługa korespondencji w celu udzielania odpowiedzi na pytania,
+            rozwiązywania problemów technicznych i ochrony przed roszczeniami
+            prawnymi.
+          </li>
+          <li>
+            <strong>Obowiązek prawny (art. 6 ust. 1 lit. c RODO):</strong>
+            przechowywanie informacji w zakresie wymaganym przez obowiązujące
+            przepisy prawa.
+          </li>
+          <li>
+            <strong>Zgoda (art. 6 ust. 1 lit. a RODO):</strong> tam, gdzie zgoda
+            jest wymagana przez prawo (np. w przypadku reklam spersonalizowanych
+            lub identyfikatorów reklamowych na terenie EOG), jest ona
+            pozyskiwana przed rozpoczęciem przetwarzania i może zostać wycofana
+            w dowolnym momencie.
+          </li>
+        </ul>
+        <p>
+          Administrator nie wykorzystuje Twoich danych do zautomatyzowanego
+          podejmowania decyzji wywołujących skutki prawne lub podobnie istotny
+          wpływ, ani do profilowania.
+        </p>
+
+        <h2>5. Dostawcy usług i ujawnianie danych</h2>
+        <p>
+          W celu działania Aplikacji oraz niniejszej strony internetowej
+          następujący zewnętrzni dostawcy usług mogą przetwarzać dane techniczne
+          lub usługowe:
+        </p>
+        <ul>
+          <li>
+            <strong>Google AdMob:</strong> wyświetla reklamy wideo z nagrodą w
+            bezpłatnej wersji Aplikacji i przetwarza powiązane dane reklamowe
+            zgodnie z
             <a
               href="https://policies.google.com/privacy"
               target="_blank"
               rel="noopener noreferrer"
               >Polityką prywatności Google</a
-            >. W przypadkach wymaganych przez przepisy prawa (w szczególności na
-            terenie EOG) wyświetlany jest formularz wyboru zgody.
+            >.
           </li>
           <li>
-            <strong>Google Play Billing (Zakupy w aplikacji):</strong>
-            Jednorazowe zakupy (takie jak LoveLetter PRO) realizowane są
-            bezpośrednio przez Google Play. Administrator nie otrzymuje danych
-            karty płatniczej ani rachunku bankowego użytkownika i przetwarza
-            wyłącznie techniczny token weryfikacji zakupu w celu odblokowania
-            funkcji PRO.
+            <strong>Google Play Billing:</strong> obsługuje zakupy w aplikacji
+            (takie jak LoveLetter PRO). Zasady przetwarzania płatności określają
+            dokumenty dotyczące prywatności i płatności Google, dostępne poprzez
+            <a
+              href="https://policies.google.com/privacy"
+              target="_blank"
+              rel="noopener noreferrer"
+              >Politykę prywatności Google</a
+            >.
           </li>
           <li>
-            <strong>Firebase Cloud Messaging:</strong> Usługa wykorzystywana
-            wyłącznie jako warstwa transportowa do dostarczania powiadomień push
-            na urządzenie użytkownika.
+            <strong>Firebase Cloud Messaging (Google):</strong> pełni wyłącznie
+            rolę warstwy transportowej do dostarczania powiadomień Push na Twoje
+            urządzenie zgodnie z warunkami prywatności Google.
+          </li>
+          <li>
+            <strong>Obsługa poczty e-mail i ujawnienia prawne:</strong>
+            korespondencja kierowana na adres
+            <a href="mailto:bonddevhelp@gmail.com">bonddevhelp@gmail.com</a>
+            obsługiwana jest przez naszego dostawcę poczty (Gmail). Możemy
+            ujawnić korespondencję lub dane techniczne, jeśli będzie to
+            niezbędne do spełnienia obowiązku prawnego albo ustalenia,
+            dochodzenia lub obrony roszczeń prawnych.
+          </li>
+          <li>
+            <strong>Hosting strony internetowej (GitHub Pages):</strong>
+            niniejsza strona z Polityką Prywatności hostowana jest w usłudze
+            GitHub Pages, która może przetwarzać techniczne informacje o żądaniu
+            (w tym adres IP) w celu dostarczenia i zabezpieczenia strony. Na
+            niniejszej stronie nie umieszczamy skryptów analitycznych,
+            reklamowych plików cookie ani żądań zewnętrznych czcionek.
           </li>
         </ul>
-
-        <h2>5. Prawa osób, których dane dotyczą (RODO)</h2>
         <p>
-          Na zasadach określonych w obowiązujących przepisach, w tym w
-          Rozporządzeniu Parlamentu Europejskiego i Rady (UE) 2016/679 (RODO),
-          przysługuje Pani/Panu prawo dostępu do danych, ich sprostowania,
-          usunięcia, ograniczenia przetwarzania, a także prawo wniesienia skargi
-          do organu nadzorczego (Prezesa Urzędu Ochrony Danych Osobowych, PUODO).
-        </p>
-        <p>
-          W celu realizacji powyższych praw należy skontaktować się pod adresem:
-          <a href="mailto:bonddevhelp@gmail.com">bonddevhelp@gmail.com</a>.
+          Wskazani dostawcy usług mogą przetwarzać informacje poza Twoim krajem,
+          w tym poza Europejskim Obszarem Gospodarczym. Ich polityki prywatności
+          opisują lokalizacje przetwarzania oraz stosowane zabezpieczenia
+          transferu danych, takie jak decyzje stwierdzające odpowiedni stopień
+          ochrony lub standardowe klauzule umowne. Skontaktuj się z nami, jeśli
+          potrzebujesz informacji o transferach dotyczących danych, nad którymi
+          sprawujemy kontrolę.
         </p>
 
-        <h2>6. Ochrona prywatności dzieci</h2>
+        <h2>6. Przechowywanie i bezpieczeństwo</h2>
+        <p>
+          Twoje lokalne preferencje, stan parowania oraz prywatne klucze
+          kryptograficzne przechowywane są w prywatnej pamięci Aplikacji na
+          Twoim urządzeniu. Komunikacja sieciowa wykorzystuje szyfrowany
+          transport (HTTPS/TLS), a rysunki i zdjęcia są szyfrowane end-to-end na
+          Twoim urządzeniu przed wysłaniem, dzięki czemu odszyfrować może je
+          wyłącznie urządzenie sparowanego partnera.
+        </p>
+        <p>
+          W zależności od wersji systemu Android, ustawień urządzenia i dostawcy
+          kopii zapasowej, lokalne dane Aplikacji zapisane na urządzeniu mogą
+          być uwzględniane w systemowej kopii zapasowej Androida lub podczas
+          przenoszenia danych na nowe urządzenie. Kopiami tymi możesz zarządzać
+          lub je wyłączyć w ustawieniach systemu Android.
+        </p>
+        <p>
+          Żaden system przechowywania ani transmisji danych nie gwarantuje
+          całkowitego bezpieczeństwa. Chroń swoje urządzenie blokadą ekranu,
+          zachowuj kody parowania w tajemnicy i skontaktuj się z nami, jeśli
+          podejrzewasz problem z bezpieczeństwem.
+        </p>
+
+        <h2>7. Okres przechowywania i znaczenie rozparowania lub usunięcia</h2>
+        <p>
+          Przesyłane zaszyfrowane rysunki, zdjęcia oraz tymczasowe kody
+          parowania przechowywane są wyłącznie tymczasowo przez czas niezbędny
+          do dostarczenia wiadomości lub zakończenia parowania, a następnie
+          ulegają automatycznemu usunięciu.
+        </p>
+        <p>
+          Tymczasowe logi techniczne i bezpieczeństwa przechowywane są wyłącznie
+          przez krótki okres operacyjny niezbędny do diagnozowania usterek,
+          utrzymania stabilności i zapobiegania nadużyciom.
+        </p>
+        <p>
+          Lokalne dane Aplikacji (takie jak ustawienia, dane parowania, pamięć
+          podręczna widżetu oraz klucze) pozostają w pamięci Twojego urządzenia
+          do czasu rozparowania, wyczyszczenia danych Aplikacji lub jej
+          odinstalowania (przy czym pliki tymczasowe zdjęć „Wyświetl raz” są
+          usuwane natychmiast po zamknięciu podglądu). Pamiętaj, że
+          odinstalowanie Aplikacji usuwa dane z lokalnej pamięci urządzenia, ale
+          nie usuwa automatycznie wcześniejszych wiadomości e-mail wysłanych do
+          pomocy technicznej, zdjęć i rysunków zapisanych ręcznie w galerii
+          urządzenia, nie resetuje identyfikatora reklamowego urządzenia ani nie
+          kasuje historii zakupów przechowywanej przez Google Play.
+        </p>
+        <p>
+          Korespondencja z pomocą techniczną przechowywana jest wyłącznie tak
+          długo, jak to konieczne do rozwiązania zgłoszenia i powiązanych
+          działań następczych albo do wypełnienia obowiązków prawnych bądź
+          ustalenia, dochodzenia lub obrony roszczeń. Google oraz GitHub stosują
+          własne zasady retencji wobec danych, nad którymi sprawują kontrolę.
+        </p>
+
+        <h2>
+          8. Zakończenie korzystania z Aplikacji lub trwałe usunięcie danych
+        </h2>
+        <p>
+          Ponieważ LoveLetter nie tworzy kont użytkowników, większość danych
+          powiązana jest wyłącznie z instalacją na Twoim urządzeniu i aktywnym
+          parowaniem. Aby zatrzymać przetwarzanie i usunąć lokalne dane, wykonaj
+          odpowiednie kroki poniżej:
+        </p>
+        <ol>
+          <li>
+            <strong>Rozparuj urządzenia i zakończ aktywną sesję:</strong> użyj
+            opcji rozparowania bezpośrednio w Aplikacji, aby odłączyć swoje
+            urządzenie od urządzenia partnera.
+          </li>
+          <li>
+            <strong>Wyczyść pamięć lokalną i odinstaluj Aplikację:</strong> w
+            ustawieniach systemu Android otwórz
+            <em>Aplikacje → LoveLetter → Pamięć</em> (nazwy mogą różnić się w
+            zależności od urządzenia), wybierz
+            <em>Wyczyść pamięć / Wyczyść dane</em>, a następnie odinstaluj
+            Aplikację.
+          </li>
+          <li>
+            <strong>Sprawdź kopie zapasowe urządzenia:</strong> zweryfikuj
+            ustawienia kopii zapasowej w systemie Android i usuń kopię
+            zawierającą stare dane Aplikacji, jeśli nie chcesz, aby lokalny stan
+            został przywrócony na innym urządzeniu.
+          </li>
+          <li>
+            <strong
+              >Zarządzaj zgodą na reklamy i identyfikatorem reklamowym:</strong
+            >
+            wycofaj zgodę reklamową w opcjach prywatności/zgody w Aplikacji
+            (jeśli są dostępne) oraz zresetuj lub usuń identyfikator reklamowy w
+            ustawieniach systemu Android (w sekcji
+            <em>Prywatność / Reklamy</em> lub <em>Google → Reklamy</em>).
+          </li>
+        </ol>
+
+        <h2>9. Dzieci</h2>
         <p>
           Aplikacja nie jest przeznaczona dla dzieci poniżej 13. roku życia (lub
-          innego minimalnego wieku wymaganego przez właściwe przepisy krajowe),
-          a Administrator nie gromadzi świadomie danych osobowych od dzieci.
+          innego minimalnego wieku wymaganego przez lokalne przepisy), a
+          Administrator nie gromadzi świadomie danych osobowych od dzieci. Tam,
+          gdzie przepisy krajowe wymagają zgody rodzica lub opiekuna prawnego na
+          korzystanie z aplikacji lub dokonywanie zakupów przez dziecko, zgoda
+          taka musi zostać uzyskana. Jeżeli rodzic lub opiekun uważa, że dziecko
+          przekazało dane osobowe (np. w korespondencji e-mail), prosimy o
+          kontakt pod adresem
+          <a href="mailto:bonddevhelp@gmail.com">bonddevhelp@gmail.com</a>,
+          abyśmy mogli pomóc w ich usunięciu.
         </p>
 
-        <h2>7. Zmiany Polityki Prywatności</h2>
+        <h2>10. Zmiany Polityki i kontakt</h2>
         <p>
-          Niniejsza Polityka Prywatności może podlegać okresowym aktualizacjom
-          wynikającym ze zmian prawnych lub technicznych. Aktualna wersja
-          dokumentu jest zawsze publikowana na niniejszej stronie wraz z datą
-          ostatniej aktualizacji.
+          Niniejsza Polityka Prywatności może być okresowo aktualizowana w
+          związku ze zmianami prawnymi, technicznymi lub operacyjnymi. Po każdej
+          aktualizacji zmieniamy datę „Ostatnia aktualizacja” na górze strony. W
+          przypadku istotnych zmian sposobu przetwarzania danych przekażemy
+          odpowiednie powiadomienie w Aplikacji lub na tej stronie przed
+          wejściem zmian w życie oraz uzyskamy zgodę tam, gdzie jest ona
+          wymagana.
+        </p>
+        <p>
+          Pytania i wnioski dotyczące prywatności:
+          <a href="mailto:bonddevhelp@gmail.com">bonddevhelp@gmail.com</a>.
         </p>
       </section>
 
